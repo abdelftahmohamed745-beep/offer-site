@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>نخيل وملح | مشويات وطواجن</title>
+<meta name="description" content="منيو نخيل وملح: مشويات وطواجن وساندوتشات ومشروبات. صفحة منيو على الموبايل، الأطباق والأسعار في مكان واحد."/>
+<meta name="robots" content="noindex, nofollow"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@400;700;800&display=swap"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@400;700;800&display=swap" media="print" onload="this.media='all'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@400;700;800&display=swap"/></noscript>
+<link href="favicon.png" rel="icon" type="image/png"/>
+<style>
+:root{
+  --sand:#f7f1e6; --sand2:#efe6d6; --ink:#2c2a26; --olive:#39432f; --olive2:#4d5a3f;
+  --terra:#b0502c; --gold:#c19a4b; --muted:#7d7566; --line:#ddd2bd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:Almarai,system-ui,sans-serif;font-size:16px;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+/* header */
+.top{background:var(--olive);color:#f7f1e6;padding:26px 0 22px;position:relative;overflow:hidden}
+.top:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(120% 90% at 100% 0%, rgba(193,154,75,.35) 0%, transparent 55%),
+  radial-gradient(90% 80% at 0% 100%, rgba(176,80,44,.28) 0%, transparent 60%);}
+.top .wrap{position:relative}
+.brandrow{display:flex;align-items:center;gap:12px}
+.mark{width:44px;height:44px;flex:0 0 auto;border-radius:50%;background:rgba(247,241,230,.12);border:1px solid rgba(247,241,230,.35);display:flex;align-items:center;justify-content:center}
+.name{font-family:Amiri,serif;font-size:34px;line-height:1;font-weight:700;letter-spacing:.5px}
+.name span{color:var(--gold)}
+.tag{font-size:13px;color:#d9d2c1;margin-top:6px;letter-spacing:.3px}
+.status{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:12.5px;background:rgba(247,241,230,.1);border:1px solid rgba(247,241,230,.25);border-radius:999px;padding:5px 12px;color:#efe9db}
+.dot{width:7px;height:7px;border-radius:50%;background:#8fbf6a;box-shadow:0 0 0 3px rgba(143,191,106,.25)}
+/* nav chips */
+.chips{position:sticky;top:0;z-index:9;background:rgba(247,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;font-size:13.5px;font-weight:700;color:var(--olive);text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px}
+.chip.on{background:var(--olive);color:#f7f1e6;border-color:var(--olive)}
+/* intro */
+.intro{padding:22px 0 6px;color:var(--muted);font-size:14.5px}
+/* section */
+section{padding:20px 0 6px}
+.sechead{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.sechead h2{font-family:Amiri,serif;font-size:26px;margin:0;font-weight:700;color:var(--olive);white-space:nowrap}
+.rule{flex:1;height:1px;background:var(--line)}
+.count{font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px;background:#fff}
+/* items */
+.item{display:flex;align-items:baseline;gap:8px;padding:11px 0;border-bottom:1px dotted var(--line)}
+.item:last-child{border-bottom:0}
+.item .t{flex:0 1 auto}
+.item .n{font-weight:700;font-size:16.5px;color:var(--ink)}
+.item .d{display:block;font-size:13px;color:var(--muted);line-height:1.6;margin-top:1px}
+.badge{display:inline-block;font-size:10.5px;font-weight:800;color:#8a3d20;background:#f6e2d5;border-radius:6px;padding:1px 7px;margin-inline-start:6px;vertical-align:middle}
+.lead{flex:1;border-bottom:1px dotted #cfc3ab;transform:translateY(-4px);min-width:14px}
+.item .p{flex:0 0 auto;font-weight:800;font-size:16.5px;color:var(--terra);font-variant-numeric:tabular-nums}
+.item .p small{font-size:11px;font-weight:400;color:var(--muted);margin-inline-start:3px}
+/* cta */
+.order{margin:26px 0 8px;background:var(--sand2);border:1px solid var(--line);border-radius:18px;padding:18px}
+.order h3{font-family:Amiri,serif;font-size:22px;margin:0 0 4px;color:var(--olive)}
+.order p{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:17px;padding:15px 18px;border-radius:14px;background:#1f8a4c;color:#fff}
+.btn.ghost{background:transparent;color:var(--olive);border:1px solid var(--olive2);margin-top:10px;font-size:15px;padding:12px}
+/* footer */
+footer{margin-top:22px;padding:20px 0 96px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center}
+footer b{color:var(--ink);font-family:Amiri,serif;font-size:15px}
+.note{margin-top:10px;font-size:12px;color:#9a9284;line-height:1.7}
+/* sticky bar */
+.bar{position:fixed;inset-inline:0;bottom:0;padding:10px 16px 12px;background:rgba(247,241,230,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.bar a{display:block;text-align:center;background:#1f8a4c;color:#fff;font-weight:800;text-decoration:none;padding:14px;border-radius:14px;font-size:16.5px}
+@media(min-width:620px){.name{font-size:40px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <div class="brandrow">
+      <div class="mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c19a4b" stroke-width="1.6" stroke-linecap="round">
+          <path d="M12 21V9"/><path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5z"/><path d="M12 9c0-3-2-5-5-5 0 3 2 5 5 5z"/><path d="M12 14c0-2.5 1.8-4 4.5-4 0 2.5-1.8 4-4.5 4z"/><path d="M12 14c0-2.5-1.8-4-4.5-4 0 2.5 1.8 4 4.5 4z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="name">نخيل <span>وملح</span></div>
+        <div class="tag">مشويات على الفحم · طواجن بلدي</div>
+      </div>
+    </div>
+    <div class="status"><span class="dot"></span> مفتوح يوميًا من ١٢ الظهر لـ١٢ بالليل</div>
+  </div>
+</div>
+
+<nav class="chips">
+  <div class="wrap">
+    <a class="chip on" href="#grill">مشاوي</a>
+    <a class="chip" href="#tagine">طواجن</a>
+    <a class="chip" href="#sandwich">ساندوتشات</a>
+    <a class="chip" href="#drinks">مشروبات</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <p class="intro">المنيو كامل بالأسعار، وكل الأطباق بتتعمل على الطلب. الأسعار بالجنيه المصري.</p>
+
+  <section id="grill">
+    <div class="sechead"><h2>مشاوي</h2><span class="rule"></span><span class="count">٤ أطباق</span></div>
+    <div class="item"><span class="t"><span class="n">كفتة مشوية<span class="badge">الأكثر طلبًا</span></span><span class="d">لحمة بلدي مفرومة على الفحم، مع طحينة وسلطة</span></span><span class="lead"></span><span class="p">١٨٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">ريش ضاني</span><span class="d">ريش متبّلة بالتوابل البلدية، بتقدم مع أرز أو عيش</span></span><span class="lead"></span><span class="p">٢٦٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">شيش طاووق</span><span class="d">فراخ متبّلة بالزبادي والليمون، أسياخ على الفحم</span></span><span class="lead"></span><span class="p">١٥٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">حمام محشي</span><span class="d">محشي فريك، بيتقدم مع الشوربة</span></span><span class="lead"></span><span class="p">٢٢٠<small>ج</small></span></div>
+  </section>
+
+  <section id="tagine">
+    <div class="sechead"><h2>طواجن</h2><span class="rule"></span><span class="count">٤ أطباق</span></div>
+    <div class="item"><span class="t"><span class="n">طاجن بامية باللحمة</span><span class="d">بامية بلدي وقطع لحمة في طاجن فخار</span></span><span class="lead"></span><span class="p">١٧٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">طاجن كوارع</span><span class="d">كوارع مسلوقة ومحمّرة بالثوم والليمون</span></span><span class="lead"></span><span class="p">١٩٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">طاجن بطاطس بالفراخ</span><span class="d">بطاطس وفراخ في صلصة طماطم بالتوابل</span></span><span class="lead"></span><span class="p">١٤٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">طاجن مكرونة بالبشاميل</span><span class="d">مكرونة باللحمة المفرومة والبشاميل</span></span><span class="lead"></span><span class="p">١٢٠<small>ج</small></span></div>
+  </section>
+
+  <section id="sandwich">
+    <div class="sechead"><h2>ساندوتشات</h2><span class="rule"></span><span class="count">٤ أطباق</span></div>
+    <div class="item"><span class="t"><span class="n">ساندوتش كفتة</span><span class="d">كفتة مشوية، طحينة، مخلل</span></span><span class="lead"></span><span class="p">٩٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">ساندوتش شيش</span><span class="d">شيش طاووق، تومية، خس وطماطم</span></span><span class="lead"></span><span class="p">٨٥<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">ساندوتش حواوشي</span><span class="d">لحمة مفرومة متبّلة، في عيش بلدي</span></span><span class="lead"></span><span class="p">٧٥<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">ساندوتش فراخ مشوية<span class="badge">خفيف</span></span><span class="d">صدور فراخ مشوية مع صوص الليمون</span></span><span class="lead"></span><span class="p">٨٠<small>ج</small></span></div>
+  </section>
+
+  <section id="drinks">
+    <div class="sechead"><h2>مشروبات</h2><span class="rule"></span><span class="count">٥ مشروبات</span></div>
+    <div class="item"><span class="t"><span class="n">شاي بالنعناع</span><span class="d">براد صغير</span></span><span class="lead"></span><span class="p">٢٥<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">قهوة تركي</span><span class="d">سادة أو مظبوط</span></span><span class="lead"></span><span class="p">٣٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">عصير قصب</span><span class="d">طازج، كوباية كبيرة</span></span><span class="lead"></span><span class="p">٣٥<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">ليمون بالنعناع</span><span class="d">مثلج</span></span><span class="lead"></span><span class="p">٤٠<small>ج</small></span></div>
+    <div class="item"><span class="t"><span class="n">مياه معدنية</span><span class="d">٦٠٠ مل</span></span><span class="lead"></span><span class="p">١٠<small>ج</small></span></div>
+  </section>
+
+  <div class="order" id="demo-note">
+    <h3>الطلب والتوصيل</h3>
+    <p>بنستقبل الطلبات من ١٢ الظهر لـ١٢ بالليل، والتوصيل داخل الحي. الصفحة دي نموذج — لو عايز واحدة لمحلك، ابعت الطلب.</p>
+    <a class="btn" href="order.html">اعمل صفحة زي دي لمحلك</a>
+    <a class="btn ghost" href="#grill">اتفرج على المنيو تاني</a>
+  </div>
+
+  <footer>
+    <b>نخيل وملح</b> · مشويات وطواجن
+    <div class="note">ده نموذج تجريبي من فريق دوري لعرض شكل صفحة منيو. المطعم والأطباق والأسعار أمثلة للعرض، وزرار الطلب مش متوصل برقم حقيقي.</div>
+  </footer>
+</main>
+
+<div class="bar"><a href="order.html">اعمل صفحة زي دي لمحلك</a></div>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip');
+  var secs=[].map.call(document.querySelectorAll('section[id]'),function(s){return s;});
+  function mark(){
+    var y=window.scrollY+140,cur=secs[0];
+    secs.forEach(function(s){ if(s.offsetTop<=y) cur=s; });
+    chips.forEach(function(c){ c.classList.toggle('on', c.getAttribute('href')==='#'+cur.id); });
+  }
+  window.addEventListener('scroll',mark,{passive:true}); mark();
+})();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>اطلب نموذج صفحة لمحلك، فريق دوري</title>
+<meta name="description" content="اطلب نموذج صفحة لمحلك من فريق دوري: تختار الشكل، وتشوف صفحتك قبل ما تدفع."/>
+<link href="https://offer-seven-eta.vercel.app/order.html" rel="canonical"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=optional" rel="preload"/><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=optional" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=optional" rel="stylesheet"/></noscript>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tajawal,system-ui,sans-serif;background:#141416;color:#f2ece1;line-height:1.7;font-size:17px}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;border-bottom:1px solid #2b2b31;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;font-size:18px}.brand span{color:#b87333}header a{color:#8e8a82;text-decoration:none;font-size:13px}
+h1{font-size:30px;margin:28px 0 8px;font-weight:800}
+.lead{color:#cfc7b8;margin:0 0 20px;font-size:16px}
+label{display:block;font-size:14px;color:#cfc7b8;margin-top:14px;font-weight:500}
+input,textarea,select{width:100%;font-family:inherit;font-size:16px;background:#1d1d21;color:#f2ece1;border:1px solid #33333a;border-radius:10px;padding:11px 12px;margin-top:5px}
+textarea{min-height:90px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;font-family:inherit;font-weight:800;font-size:16px;border-radius:12px;padding:14px 22px;border:1px solid #33333a;background:#26262b;color:#f2ece1;cursor:pointer;text-decoration:none}
+.btn.p{background:#b87333;border-color:#b87333;color:#1a1208}
+.hint{font-size:13px;color:#8e8a82;margin-top:10px}
+.prev{background:#1d1d21;border:1px solid #33333a;border-radius:12px;padding:14px;margin-top:16px;white-space:pre-wrap;font-size:14px;color:#cfc7b8;display:none}
+footer{padding:26px 0 44px;border-top:1px solid #2b2b31;color:#8e8a82;font-size:13px;margin-top:26px}
+footer a{color:#8e8a82}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "صفحة موقع لمحلك", "areaServed": "مصر", "offers": {"@type": "Offer", "price": "100", "priceCurrency": "EGP"}, "provider": {"@type": "Organization", "name": "فريق دوري", "email": "dory.platform.service@gmail.com"}}</script><link href="favicon.png" rel="icon" type="image/png"/><link href="favicon.png" rel="apple-touch-icon"/>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">فريق <span>دوري</span></div><a href="index.html">كل الخدمات</a></header>
+<main>
+<h1>اطلب نموذج لمحلك</h1>
+<p class="lead">املا اللي تعرفه في دقيقة، وهيطلعلك طلب جاهز تبعته على إيميلنا بضغطة. بنعملك النموذج الأول، وتدفع بس لو عجبك.</p>
+<div style="background:#1d1d21;border:1px solid #4a3a26;border-radius:12px;padding:14px 16px;margin:0 0 6px">
+<div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap">
+<span style="font-size:26px;font-weight:800;color:#d08b4a;line-height:1">١٠٠ جنيه</span>
+<span style="font-size:14px;color:#cfc7b8">للصفحة الواحدة · والمنيو زي أي صفحة</span>
+</div>
+<div style="font-size:14px;color:#cfc7b8;margin-top:8px">مفيش دفع دلوقتي: بنعملك النموذج الأول، وتدفع بس لو عجبك. مفيش اشتراك شهري.</div>
+</div>
+<div style="margin-top:26px;font-size:13px;font-weight:800;color:#b87333;letter-spacing:.5px">١. محلك</div><label>اسم المحل<input id="shop" oninput="build()" placeholder="مثال: حلاقة النخبة"/></label>
+<label>النوع
+  <select id="kind" onchange="build()">
+<option disabled="" selected="" value="">اختار نوع محلك</option><option>حلاق</option><option>مطعم</option><option>كافيه</option><option>صيانة</option><option>محل ملابس</option><option>تاني</option>
+</select>
+</label>
+<label>المنطقة<input id="area" oninput="build()" placeholder="مثال: فيصل، الجيزة"/></label>
+<div style="margin-top:26px;font-size:13px;font-weight:800;color:#b87333;letter-spacing:.5px">٢. الشكل</div><label>الشكل والألوان
+  <select id="style" onchange="build()">
+<option>مش متأكد، اختاروا أنتم</option><option>غامق وذهبي</option><option>فاتح وبسيط</option><option>ألوان المحل نفسه</option>
+</select>
+</label>
+<label>لينك المنيو أو صور المحل (اختياري)<input id="links" oninput="build()" placeholder="رابط صفحة أو درايف"/></label>
+<div style="margin-top:26px;font-size:13px;font-weight:800;color:#b87333;letter-spacing:.5px">٣. تفاصيل الصفحة</div><label>الخدمات والأسعار (سطر لكل خدمة)<textarea id="svc" oninput="build()" placeholder="حلاقة شعر، ٦٠
+حلاقة دقن، ٤٠"></textarea></label>
+<label>المواعيد<input id="hours" oninput="build()" placeholder="السبت – الخميس: ١٠ ص – ١١ م"/></label>
+<label>رقم الواتساب<input id="phone" inputmode="tel" oninput="build()" placeholder="01xxxxxxxxx"/><span style="display:block;font-size:13px;color:#8e8a82;margin-top:6px">عليه هنبعتلك النموذج، فمحتاجينه. مبيتشاركش مع حد ومش بيظهر على الصفحة.</span></label>
+<label>إيميلك (اختياري)<input id="mail" type="email" inputmode="email" dir="ltr" autocomplete="email" oninput="build()" placeholder="name@example.com"/><span style="display:block;font-size:13px;color:#8e8a82;margin-top:6px">لو كتبته، هنقدر نرد عليك على إيميلك على طول. مش إجباري — لو مش عايز، سيبه فاضي.</span></label>
+<div class="row">
+<button class="btn p" id="send" type="button">ابعت الطلب</button>
+<button class="btn" onclick="copyText()">انسخ الطلب</button>
+</div>
+<div class="hint" style="margin-top:8px">الطلب بيوصلنا على طول على إيميلنا، وبنرد على رقم الواتساب اللي كتبته فوق.</div>
+<input autocomplete="off" id="botcheck" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+<div id="need" style="display:none;background:#221a18;border:1px solid #4a2e26;border-radius:10px;padding:12px 14px;margin-top:12px;font-size:14px;color:#e0b8a8"></div>
+<div style="margin-top:14px;background:#1d1d21;border:1px solid #33333a;border-radius:10px;padding:12px 14px">
+<div style="font-size:14px;color:#cfc7b8">الإيميل اللي تبعت عليه:</div>
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px">
+<b dir="ltr" style="font-size:15px">dory.platform.service@gmail.com</b>
+<button class="btn" onclick="copyMail(this)" style="padding:8px 14px;font-size:14px">انسخ الإيميل</button>
+</div>
+<div class="hint" style="margin-top:8px">الطلب بيوصلنا تلقائي على الإيميل ده أول ما تدوس «ابعت الطلب». الإيميل مكتوب هنا لو حبيت تبعت حاجة زيادة أو تضيف رقمك بعدين.</div>
+</div>
+<div class="prev" id="prev"></div>
+<div id="done" style="display:none;background:#1d1d21;border:1px solid #b87333;border-radius:12px;padding:16px;margin-top:18px">
+<div id="doneTitle" style="font-weight:800;color:#d08b4a;margin-bottom:8px"></div>
+<div style="font-size:14px;color:#cfc7b8">رقم طلبك: <b id="code" style="color:#f2ece1;letter-spacing:1px"></b></div>
+<div id="doneBody" style="font-size:14px;color:#cfc7b8;margin-top:8px"></div>
+</div>
+<section>
+<h2>قد يهمك كمان</h2>
+<ul><li><a href="pricing.html" style="color:#d08b4a">الأسعار قبل ما تطلب</a></li><li><a href="samples.html" style="color:#d08b4a">شوف نماذج قبل ما تطلب</a></li><li><a href="menu-qr.html" style="color:#d08b4a">منيو إلكتروني بكود QR</a></li></ul>
+</section>
+<nav style="display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:14px 0 4px;color:#8e8a82"><a href="index.html" style="color:#8e8a82">الرئيسية</a><a href="samples.html" style="color:#8e8a82">نماذج</a><a href="pricing.html" style="color:#8e8a82">الأسعار</a><a href="order.html" style="color:#d08b4a">اطلب نموذج</a><a href="barber.html" style="color:#8e8a82">حلاق</a><a href="restaurant.html" style="color:#8e8a82">مطعم</a><a href="repair.html" style="color:#8e8a82">صيانة</a><a href="cafe.html" style="color:#8e8a82">كافيه</a><a href="menu.html" style="color:#8e8a82">منيو إلكتروني</a><a href="menu-qr.html" style="color:#8e8a82">منيو QR</a><a href="menu-cost.html" style="color:#8e8a82">تكلفة المنيو</a><a href="menu-vs-site.html" style="color:#8e8a82">موقع ولا منيو؟</a><a href="site-no-subscription.html" style="color:#8e8a82">بدون اشتراك</a><a href="price-egypt.html" style="color:#8e8a82">أسعار</a><a href="bio.html" style="color:#8e8a82">لينك البايو</a></nav>
+</main>
+<section><h2>اختار صفحة الخدمة حسب نشاطك</h2><p>كل صفحة ١٠٠ جنيه (والمنيو زي أي صفحة)، والموقع من عدة صفحات ٤٠٠ جنيه، مرة واحدة. شوف التفاصيل المناسبة لنشاطك:</p><ul><li><a href="barber.html">صفحة موقع لحلاق</a></li><li><a href="restaurant.html">منيو إلكتروني لمطعم</a></li><li><a href="repair.html">صفحة لفني صيانة</a></li><li><a href="cafe.html">منيو إلكتروني لكافيه</a></li><li><a href="bio.html">صفحة لينك بايو للمحل</a></li><li><a href="menu-qr.html">منيو QR للمطاعم والكافيهات</a></li></ul></section><footer>فريق دوري · <a href="mailto:dory.platform.service@gmail.com">dory.platform.service@gmail.com</a> · <a href="sitemap.html">خريطة الموقع</a></footer>
+</div>
+<script>
+var MAIL = 'dory.platform.service@gmail.com';
+var ACCESS_KEY = '57cddea5-8ec6-49ee-bea4-c240d81a0c89';
+var MAILTO = '#';
+function makeCode(){
+  var c = sessionStorage.getItem('dory_code');
+  if(!c){
+    var a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', o='DRY-';
+    for(var i=0;i<4;i++) o += a[Math.floor(Math.random()*a.length)];
+    c = o; sessionStorage.setItem('dory_code', c);
+  }
+  return c;
+}
+function v(id){ return (document.getElementById(id).value||'').trim(); }
+function text(){
+  var rows = [
+    ['رقم الطلب', makeCode()],
+    ['اسم المحل', v('shop')],
+    ['النوع', v('kind')],
+    ['المنطقة', v('area')],
+    ['رقم الواتساب', v('phone')],
+    ['الإيميل', v('mail')],
+    ['المواعيد', v('hours')],
+    ['الشكل والألوان', v('style')],
+    ['لينك المنيو/الصور', v('links')],
+    ['الخدمات والأسعار', v('svc')]
+  ];
+  var out = '';
+  for (var i = 0; i < rows.length; i++) {
+    if (!rows[i][1]) continue;
+    out += rows[i][0] + ': ' + rows[i][1] + '\n';
+  }
+  return out + '\nابعته على: dory.platform.service@gmail.com\n';
+}
+function build(){
+  var body = text();
+  document.getElementById('prev').style.display = body.trim().length > 40 ? 'block' : 'none';
+  document.getElementById('prev').textContent = body;
+  MAILTO = 'mailto:' + MAIL +
+    '?subject=' + encodeURIComponent('[' + makeCode() + '] طلب نموذج صفحة' + (v('shop') ? '، ' + v('shop') : '')) +
+    '&body=' + encodeURIComponent(body);
+}
+function showDone(mode){
+  document.getElementById('code').textContent = makeCode();
+  var t = document.getElementById('doneTitle'), b = document.getElementById('doneBody');
+  if(mode === 'copied'){
+    t.textContent = 'طلبك جاهز، محتاج تبعته';
+    b.innerHTML = 'الطلب مكتوب تحت؛ اضغط <b>«انسخ الطلب»</b> وابعته على <b dir="ltr">dory.platform.service@gmail.com</b>، ورقم الطلب فوق ده اللي هنتابعه بيه.';
+  } else {
+    t.textContent = 'طلبك جاهز، محتاج تبعته';
+    b.innerHTML = 'اضغط <b>«انسخ الطلب»</b> وابعته على <b dir="ltr">dory.platform.service@gmail.com</b>.';
+  }
+  document.getElementById('done').style.display = 'block';
+}
+document.getElementById('send').addEventListener('click', function(e){
+  e.preventDefault();
+  var m = missingFields();
+  if(m.length){ showMissing(m); return; }
+  var digits = v('phone').replace(/[^0-9]/g, '');
+  if(!/^01[0-9]{9}$/.test(digits)){
+    var box = document.getElementById('need');
+    box.innerHTML = 'رقم الواتساب مش مظبوط. اكتبه ١١ رقم ويبدأ بـ٠١، مثال: 01012345678. عليه هنبعتلك النموذج.';
+    box.style.display = 'block';
+    document.getElementById('done').style.display = 'none';
+    var ph = document.getElementById('phone');
+    ph.style.borderColor = '#c46a5a';
+    box.scrollIntoView({block:'center'});
+    try{ ph.focus({preventScroll:true}); }catch(e){ ph.focus(); }
+    return;
+  }
+  var mailv = v('mail');
+  if(mailv && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mailv)){
+    var mbox = document.getElementById('need');
+    mbox.innerHTML = 'الإيميل شكله مش مظبوط. صحّحه، أو سيبه فاضي لو مش عايز تكتبه.';
+    mbox.style.display = 'block';
+    document.getElementById('done').style.display = 'none';
+    var em = document.getElementById('mail');
+    em.style.borderColor = '#c46a5a';
+    mbox.scrollIntoView({block:'center'});
+    try{ em.focus({preventScroll:true}); }catch(e){ em.focus(); }
+    return;
+  }
+  document.getElementById('need').style.display = 'none';
+  var btn = this, old = btn.textContent;
+  btn.disabled = true; btn.textContent = 'بيتبعت...';
+  var code = makeCode();
+  var data = {
+    access_key: ACCESS_KEY,
+    subject: '[' + code + '] طلب نموذج صفحة' + (v('shop') ? '، ' + v('shop') : ''),
+    from_name: 'فريق دوري - الموقع',
+    'رقم الطلب': code,
+    'اسم المحل': v('shop'),
+    'النوع': document.getElementById('kind').value,
+    'المنطقة': v('area'),
+    'التشكيل والألوان': document.getElementById('style').value,
+    'لينك المنيو أو الصور': v('links') || 'مش مذكور',
+    'الخدمات والأسعار': v('svc'),
+    'المواعيد': v('hours') || 'مش مذكور',
+    'رقم الواتساب': v('phone') || 'مش مذكور',
+    'الإيميل': v('mail') || 'مش مذكور',
+    botcheck: document.getElementById('botcheck').checked
+  };
+  if(v('mail')){ data.replyto = v('mail'); }
+  var finish = function(ok){
+    btn.disabled = false; btn.textContent = old;
+    if(ok){ showSent(); } else { showFallback(); }
+  };
+  var ctl = new AbortController();
+  var timer = setTimeout(function(){ ctl.abort(); }, 12000);
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json', 'Accept':'application/json'},
+    body: JSON.stringify(data),
+    signal: ctl.signal
+  }).then(function(r){ return r.json(); }).then(function(j){
+    clearTimeout(timer); finish(!!(j && j.success));
+  }).catch(function(){ clearTimeout(timer); finish(false); });
+});
+function showSent(){
+  var t = document.getElementById('doneTitle'), b = document.getElementById('doneBody');
+  t.textContent = 'تم إرسال طلبك ✓';
+  b.innerHTML = 'وصلنا طلبك ورقم الطلب فوق. هنبعتلك النموذج على رقم الواتساب اللي كتبته، ولو عايز تضيف حاجة ابعت على <b dir="ltr">dory.platform.service@gmail.com</b> واذكر رقم الطلب.';
+  document.getElementById('code').textContent = makeCode();
+  sessionStorage.removeItem('dory_code');
+  document.getElementById('prev').style.display = 'none';
+  var d = document.getElementById('done');
+  d.style.display = 'block';
+  d.scrollIntoView({block:'center'});
+}
+function showFallback(){
+  var t = document.getElementById('doneTitle'), b = document.getElementById('doneBody');
+  t.textContent = 'الإرسال التلقائي مش شغال، ابعت الطلب من هنا';
+  b.innerHTML = 'اضغط <b>«انسخ الطلب»</b> وابعته على <b dir="ltr">dory.platform.service@gmail.com</b>، أو <a href="' + MAILTO + '" style="color:#d08b4a">افتح الإيميل</a>. ورقم الطلب فوق ده اللي هنتابعه بيه.';
+  document.getElementById('code').textContent = makeCode();
+  document.getElementById('done').style.display = 'block';
+}
+function confirmCopied(){
+  var t = document.getElementById('doneTitle'), b = document.getElementById('doneBody');
+  if(t) t.textContent = 'الطلب اتنسخ ✓، ابعته';
+  if(b) b.innerHTML = 'الصقه في إيميل أو رسالة وابعته على <b dir="ltr">dory.platform.service@gmail.com</b>، ورقم الطلب فوق ده اللي هنتابعه بيه.';
+}
+function copyMail(btn){
+  var old = btn.textContent;
+  if(tryCopy(MAIL)){ btn.textContent = 'اتنسخ ✓'; setTimeout(function(){ btn.textContent = old; }, 1800); }
+}
+function tryCopy(t){
+  var ok = false;
+  try{
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.right='0'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+  }catch(e){ ok = false; }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(function(){ confirmCopied(); }, function(){});
+  }
+  return ok;
+}
+function missingFields(){
+  var m = [];
+  if(!v('shop')) m.push(['shop','اسم المحل']);
+  if(!v('svc')) m.push(['svc','الخدمات والأسعار']);
+  if(!v('kind')) m.push(['kind','نوع المحل']);
+  if(!v('phone')) m.push(['phone','رقم الواتساب']);
+  return m;
+}
+function showMissing(m){
+  var box = document.getElementById('need');
+  var names = m.map(function(x){ return '<b>«' + x[1] + '»</b>'; }).join(' و');
+  box.innerHTML = 'لسه محتاج ' + names + ' قبل ما الطلب يبقى جاهز. مليهم وهيبقى جاهز على طول.';
+  box.style.display = 'block';
+  document.getElementById('done').style.display = 'none';
+  document.getElementById('prev').style.display = 'none';
+  var el = document.getElementById(m[0][0]);
+  el.style.borderColor = '#c46a5a';
+  box.scrollIntoView({block:'center'});
+  try{ el.focus({preventScroll:true}); }catch(e){ el.focus(); }
+  el.addEventListener('input', function clr(){ el.style.borderColor='#33333a'; el.removeEventListener('input', clr); });
+}
+function copyText(){
+  var m = missingFields();
+  if(m.length){ showMissing(m); return; }
+  document.getElementById('need').style.display = 'none';
+  var t = text();
+  showDone('copied');
+  if(tryCopy(t)) confirmCopied();
+}
+build();
+</script>
+<script defer="" src="/_vercel/insights/script.js"></script>
+</body>
+</html>
